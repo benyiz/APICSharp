@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "yv3W3cRWF+8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\benru\\Desktop\\desarrollo\\MiPrimeraAPI\\MiPrimeraAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\benru\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "C:\\Users\\benru\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
